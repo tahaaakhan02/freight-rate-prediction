@@ -1,0 +1,21 @@
+{
+  "model_A": {
+    "mae": 171.15789984107616,
+    "mape": 0.07286146447142045,
+    "r2": 0.812037834156073,
+    "holdout_rows": 9670
+  },
+  "model_B": {
+    "mae": 181.96254631651496,
+    "mape": 0.07523817160057937,
+    "r2": 0.8065992519936713,
+    "holdout_rows": 9670
+  },
+  "train_rows": 38330,
+  "cutoff_date": "2025-08-31",
+  "weight_median": 31496.0,
+  "market_median": 1.0558,
+  "negative_weight_rows_fixed": 292,
+  "missing_weight_rows": 300,
+  "missing_market_index_rows": 374
+}
